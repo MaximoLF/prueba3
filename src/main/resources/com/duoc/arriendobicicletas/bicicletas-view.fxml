@@ -51,8 +51,8 @@
                 <Label fx:id="lblModo" style="-fx-font-weight: bold;" text="Modo: Nueva Bicicleta" />
                 <Region HBox.hgrow="ALWAYS" />
                 <Button fx:id="btnLimpiar" onAction="#limpiarFormulario" text="Limpiar / Nuevo" />
-                <Button fx:id="btnGuardar" onAction="#guardarBicicleta" style="-fx-base: #2b579a; -fx-text-fill: white;" text="Guardar Bicicleta" />
-                <Button disable="true" fx:id="btnEliminar" onAction="#eliminarBicicleta" style="-fx-base: red; -fx-text-fill: white;" text="Eliminar Bicicleta" />
+                <Button fx:id="btnGuardar" onAction="#guardarBicicleta" style="-fx-base: green; -fx-text-fill: white;" text="Guardar Bicicleta" />
+                <Button fx:id="btnEliminar" disable="true" onAction="#eliminarBicicleta" style="-fx-base: red; -fx-text-fill: white;" text="Eliminar Bicicleta" />
             </children>
         </HBox>
 

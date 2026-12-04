@@ -19,7 +19,7 @@ public class ConexionDB {
                 Connection con = ConexionDB.obtenerConexion()
         ) {
             System.out.println("Exito al conectar");
-             ConexionDB.crearTablaBicicletas();
+             //ConexionDB.crearTablaBicicletas();
         } catch (SQLException ex) {
             System.out.println("Error al conectar: " + ex.getMessage());
         }
