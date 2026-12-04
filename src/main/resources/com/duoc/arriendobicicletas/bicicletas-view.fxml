@@ -3,13 +3,18 @@
 <?import javafx.geometry.*?>
 <?import javafx.scene.control.*?>
 <?import javafx.scene.layout.*?>
+<?import javafx.scene.text.*?>
 
-<VBox alignment="CENTER" spacing="15.0" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.duoc.arriendobicicletas.controller.BicicletasController">
+<VBox alignment="CENTER" prefHeight="579.0" prefWidth="773.0" spacing="15.0" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.duoc.arriendobicicletas.controller.BicicletasController">
     <padding>
         <Insets bottom="20.0" left="20.0" right="20.0" top="20.0" />
     </padding>
     <children>
-        <!-- FORMULARIO CREAR / ACTUALIZAR -->
+      <Label alignment="CENTER" contentDisplay="CENTER" prefHeight="39.0" prefWidth="310.0" text="Arriendo de bicicletas" textAlignment="CENTER">
+         <font>
+            <Font name="System Bold" size="27.0" />
+         </font>
+      </Label>
         <GridPane hgap="10.0" vgap="10.0">
             <columnConstraints>
                 <ColumnConstraints prefWidth="120.0" />
@@ -19,13 +24,13 @@
             </columnConstraints>
             <children>
                 <Label text="Descripción:" GridPane.columnIndex="0" GridPane.rowIndex="0" />
-                <TextField fx:id="txtDescripcion" promptText="Ej: Trek Marlin 7" GridPane.columnIndex="1" GridPane.rowIndex="0" />
+                <TextField fx:id="txtDescripcion" prefHeight="25.0" prefWidth="185.0" promptText="Ej: Trek Marlin 7" GridPane.columnIndex="1" GridPane.rowIndex="0" />
 
-                <Label text="Año Fabricación:" GridPane.columnIndex="2" GridPane.rowIndex="0" />
-                <TextField fx:id="txtAnio" promptText="Ej: 2024" GridPane.columnIndex="3" GridPane.rowIndex="0" />
+                <Label text="Año Fabricación:" GridPane.rowIndex="1" />
+                <TextField fx:id="txtAnio" promptText="Ej: 2024" GridPane.columnIndex="1" GridPane.rowIndex="1" />
 
-                <Label text="Precio por día ($):" GridPane.columnIndex="0" GridPane.rowIndex="1" />
-                <TextField fx:id="txtPrecioDia" promptText="Ej: 15000" GridPane.columnIndex="1" GridPane.rowIndex="1" />
+                <Label text="Precio por día ($):" GridPane.columnIndex="2" />
+                <TextField fx:id="txtPrecioDia" promptText="Ej: 15000" GridPane.columnIndex="3" />
 
                 <CheckBox fx:id="chkUsada" text="¿Es usada? (10% dcto semanal)" GridPane.columnIndex="2" GridPane.columnSpan="2" GridPane.rowIndex="1" />
 
@@ -45,7 +50,6 @@
             </rowConstraints>
         </GridPane>
 
-        <!-- BOTONES DE ACCIÓN -->
         <HBox alignment="CENTER_RIGHT" spacing="10.0">
             <children>
                 <Label fx:id="lblModo" style="-fx-font-weight: bold;" text="Modo: Nueva Bicicleta" />
@@ -56,7 +60,6 @@
             </children>
         </HBox>
 
-        <!-- TABLA DE BICICLETAS -->
         <TableView fx:id="tableBicicletas" prefHeight="300.0" prefWidth="720.0">
             <columns>
                 <TableColumn fx:id="colId" prefWidth="45.0" text="ID" />

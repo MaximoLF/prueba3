@@ -23,7 +23,6 @@ public class BicicletasController {
         this.repo = new BicicletasRepositoryImpl();
     }
 
-    // Controles del Formulario
     @FXML private TextField txtDescripcion;
     @FXML private TextField txtAnio;
     @FXML private TextField txtPrecioDia;
@@ -35,14 +34,13 @@ public class BicicletasController {
     @FXML private Button btnGuardar;
     @FXML public Button btnEliminar;
 
-    // Controles de la Tabla
     @FXML private TableView<Bicicleta> tableBicicletas;
     @FXML private TableColumn<Bicicleta, Long> colId;
     @FXML private TableColumn<Bicicleta, String> colDescripcion;
     @FXML private TableColumn<Bicicleta, Integer> colAnio;
     @FXML private TableColumn<Bicicleta, String> colUsada;
     @FXML private TableColumn<Bicicleta, String> colDetalle;
-    @FXML private TableColumn<Bicicleta, Double> colPrecioDia;
+    @FXML private TableColumn<Bicicleta, String> colPrecioDia;
     @FXML private TableColumn<Bicicleta, String> colPrecioSemanal;
 
     @FXML
@@ -81,7 +79,10 @@ public class BicicletasController {
         colId.setCellValueFactory(new PropertyValueFactory<>("id"));
         colDescripcion.setCellValueFactory(new PropertyValueFactory<>("descripcion"));
         colAnio.setCellValueFactory(new PropertyValueFactory<>("anioFabricacion"));
-        colPrecioDia.setCellValueFactory(new PropertyValueFactory<>("precioDia"));
+        colPrecioDia.setCellValueFactory(cellData -> {
+            double precio = cellData.getValue().getPrecioDia();
+            return new SimpleStringProperty(String.format("$%.0f", precio));
+        });
 
         colUsada.setCellValueFactory(cellData -> {
             boolean usada = cellData.getValue().isUsada();
@@ -102,7 +103,7 @@ public class BicicletasController {
 
         colPrecioSemanal.setCellValueFactory(cellData -> {
             double semanal = cellData.getValue().getPrecioSemanal();
-            return new SimpleStringProperty(String.format("$%.2f", semanal));
+            return new SimpleStringProperty(String.format("$%.0f", semanal));
         });
     }
 
