@@ -15,11 +15,12 @@ public class ConexionDB {
     }
 
     public static void main(String[] args) {
-        try (
-                Connection con = ConexionDB.obtenerConexion()
-        ) {
+        try (Connection con = ConexionDB.obtenerConexion()) {
             System.out.println("Exito al conectar");
-             //ConexionDB.crearTablaBicicletas();
+            // 1. Borra la tabla vieja
+            //ConexionDB.eliminarTablaBicicletas();
+            // 2. Crea la tabla nueva con las columnas de BicicletaElectrica
+            //ConexionDB.crearTablaBicicletas();
         } catch (SQLException ex) {
             System.out.println("Error al conectar: " + ex.getMessage());
         }
@@ -37,6 +38,10 @@ public class ConexionDB {
                         + "tipoMontana VARCHAR2(30), "
                         + "esElectrica BOOLEAN DEFAULT FALSE NOT NULL, "
                         + "tipoRuta VARCHAR2(30), "
+                        + "tipoMotor VARCHAR2(30), "
+                        + "incluyeCargador BOOLEAN DEFAULT FALSE NOT NULL, "
+                        + "autonomiaKm NUMBER(4), "
+                        + "capacidadBateriaWh BINARY_DOUBLE, "
                         + "tipoBicicleta VARCHAR2(20) NOT NULL"
                         + ")";
         try (

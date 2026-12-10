@@ -1,0 +1,131 @@
+/* Fondo general de la ventana */
+.root {
+    -fx-background-color: #f4f6f9;
+    -fx-font-family: "Segoe UI", "Roboto", "Arial", sans-serif;
+    -fx-font-size: 13px;
+}
+
+/* Encabezado tipo tarjeta superior */
+.header-box {
+    -fx-background-color: #ffffff;
+    -fx-padding: 12 18 12 18;
+    -fx-background-radius: 8;
+    -fx-border-color: #e0e4e8;
+    -fx-border-radius: 8;
+    -fx-border-width: 1;
+}
+
+.titulo-principal {
+    -fx-text-fill: #002138;
+    -fx-font-size: 21px;
+    -fx-font-weight: bold;
+}
+
+.subtitulo {
+    -fx-text-fill: #5c6b73;
+    -fx-font-size: 12px;
+}
+
+/* Tarjeta del formulario */
+.card-panel {
+    -fx-background-color: #ffffff;
+    -fx-padding: 15;
+    -fx-background-radius: 8;
+    -fx-border-color: #e0e4e8;
+    -fx-border-radius: 8;
+}
+
+/* Etiquetas */
+.label {
+    -fx-text-fill: #2c3e50;
+    -fx-font-weight: bold;
+}
+
+/* Campos de texto y ComboBox */
+.text-field, .combo-box {
+    -fx-background-color: #ffffff;
+    -fx-border-color: #cbd5e1;
+    -fx-border-radius: 5;
+    -fx-background-radius: 5;
+    -fx-padding: 6 10 6 10;
+}
+
+.text-field:focused, .combo-box:focused {
+    -fx-border-color: #002138;
+    -fx-border-width: 1.5;
+}
+
+/* Botones modernos con bordes redondeados y efecto hover */
+.button {
+    -fx-font-weight: bold;
+    -fx-background-radius: 6;
+    -fx-padding: 7 15 7 15;
+    -fx-cursor: hand;
+    -fx-background-color: #e2e8f0;
+    -fx-text-fill: #1e293b;
+}
+
+.button:hover {
+    -fx-background-color: #cbd5e1;
+}
+
+.btn-buscar {
+    -fx-background-color: #002138;
+    -fx-text-fill: #F8B31C;
+}
+.btn-buscar:hover {
+    -fx-background-color: #003559;
+}
+
+.btn-guardar {
+    -fx-background-color: #16a34a;
+    -fx-text-fill: white;
+}
+.btn-guardar:hover {
+    -fx-background-color: #15803d;
+}
+
+.btn-eliminar {
+    -fx-background-color: #dc2626;
+    -fx-text-fill: white;
+}
+.btn-eliminar:hover {
+    -fx-background-color: #b91c1c;
+}
+
+/* Estilo de la Tabla (TableView) */
+.table-view {
+    -fx-background-color: #ffffff;
+    -fx-border-color: #e0e4e8;
+    -fx-border-radius: 8;
+    -fx-background-radius: 8;
+}
+
+.table-view .column-header-background {
+    -fx-background-color: #002138;
+    -fx-background-radius: 8 8 0 0;
+}
+
+.table-view .column-header, .table-view .filler {
+    -fx-background-color: transparent;
+    -fx-size: 34px;
+}
+
+.table-view .column-header .label {
+    -fx-text-fill: #ffffff;
+    -fx-font-weight: bold;
+}
+
+.table-row-cell:odd {
+    -fx-background-color: #f8fafc;
+}
+
+.table-row-cell:selected {
+    -fx-background-color: #fef3c7;
+    -fx-text-fill: #002138;
+}
+
+.table-row-cell:selected .text {
+    -fx-fill: #002138;
+    -fx-font-weight: bold;
+}
