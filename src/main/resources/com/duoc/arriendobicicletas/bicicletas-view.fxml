@@ -105,12 +105,12 @@
         <TableView fx:id="tableBicicletas" prefHeight="320.0" VBox.vgrow="ALWAYS">
             <columns>
                 <TableColumn fx:id="colId" prefWidth="45.0" text="ID" />
-                <TableColumn fx:id="colDescripcion" prefWidth="175.0" text="Descripción" />
-                <TableColumn fx:id="colAnio" prefWidth="60.0" text="Año" />
-                <TableColumn fx:id="colUsada" prefWidth="105.0" text="Estado" />
-                <TableColumn fx:id="colDetalle" prefWidth="295.0" text="Tipo / Característica" />
-                <TableColumn fx:id="colPrecioDia" prefWidth="90.0" text="Precio Día" />
-                <TableColumn fx:id="colPrecioSemanal" prefWidth="105.0" text="Precio Semanal" />
+                <TableColumn fx:id="colDescripcion" prefWidth="194.0" text="Descripción" />
+                <TableColumn fx:id="colAnio" prefWidth="52.0" text="Año" />
+                <TableColumn fx:id="colUsada" prefWidth="110.0" text="Estado" />
+                <TableColumn fx:id="colDetalle" prefWidth="289.0" text="Tipo / Característica" />
+                <TableColumn fx:id="colPrecioDia" prefWidth="88.0" text="Precio Día" />
+                <TableColumn fx:id="colPrecioSemanal" prefWidth="108.0" text="Precio Semanal" />
             </columns>
         </TableView>
     </children>
